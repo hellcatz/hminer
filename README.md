@@ -1,4 +1,4 @@
-PROJECT DEPRECATED
+PROJECT DEPRECATED, see https://github.com/hellcatz/vaim
 
 ~~~~
 ----------------------------------------------------------------------
